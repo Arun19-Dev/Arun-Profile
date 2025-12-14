@@ -30,49 +30,45 @@ const About = () => {
         <h2 className="section__title">About Me</h2>
 
         <div className="about__container grid">
-      
-          <img src={img} alt="" className='about__img' width={'200px'} height={'200px'} style={{borderRadius:"50%"}} />
+
+          <img src={img} alt="" className='about__img' width={'200px'} height={'200px'} style={{ borderRadius: "50%" }} />
 
 
 
           <div className="about__data grid">
             <div className="about__info">
-              <p className="about__description"> I am a dedicated software developer with expertise in frontend development. I have
- 6 months of experience in frontend development and am currently doing an
- apprenticeship in backend development at Vizweb Solutions. I hold a MERN Stack
- certification from Profenaa Technologies and am building my skills in Node.js,
- Express, and MongoDB to enhance my full-stack abilities.</p>
+              <p className="about__description"> I am a dedicated software developer with expertise in frontend development. I have 6 months of experience in frontend development and I work as a freelancer. I hold a MERN Stack certification from Profenaa Technologies and am building my skills in Node.js, Express, and MongoDB to enhance my full-stack abilities.</p>
               <a href={Arunresume} download={Arunresume} className="btn">Download CV</a>
 
-              
+
             </div>
             <div className="about__skills grid">
 
-                <div className="skills__data"> 
-                  <div className="skills__titles">
-                    <h3 className="skills__name">Frontend</h3>
-                      <span className="skills__number ">90%</span>
-                  </div>
-                  <div className="skills__bar">
-                    <span className="skills__percentage development"></span>
-                  </div>
-
+              <div className="skills__data">
+                <div className="skills__titles">
+                  <h3 className="skills__name">Frontend</h3>
+                  <span className="skills__number ">90%</span>
+                </div>
+                <div className="skills__bar">
+                  <span className="skills__percentage development"></span>
                 </div>
 
+              </div>
 
-                <div className="skills__data"> 
-                  <div className="skills__titles">
-                    <h3 className="skills__name">Backend</h3>
-                      <span className="skills__number ">50%</span>
-                  </div>
-                  <div className="skills__bar">
-                    <span className="skills__percentage api"></span>
-                  </div>
 
+              <div className="skills__data">
+                <div className="skills__titles">
+                  <h3 className="skills__name">Backend</h3>
+                  <span className="skills__number ">50%</span>
+                </div>
+                <div className="skills__bar">
+                  <span className="skills__percentage api"></span>
                 </div>
 
+              </div>
 
-                {/* <div className="skills__data"> 
+
+              {/* <div className="skills__data"> 
                   <div className="skills__titles">
                     <h3 className="skills__name">Developement</h3>
                       <span className="skills__number developement">90%</span>
@@ -83,17 +79,17 @@ const About = () => {
 
                 </div> */}
 
-              </div>
+            </div>
 
           </div>
         </div>
-        
 
-        <AboutBox/>
+
+        <AboutBox />
 
       </section>
 
-   
+
     </>
   )
 }

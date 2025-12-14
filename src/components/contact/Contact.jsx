@@ -42,7 +42,7 @@ const Contact = () => {
 
   return (
     <section className="contact container section" id="Contact">
-      <h2 className="section__title">Get In Touch</h2>
+      <h2 className="section__title">Get in Touch</h2>
 
       <div className="contact__container grid">
         <div className="contact__info">
@@ -88,19 +88,19 @@ const Contact = () => {
             />
           </div>
 
-          <div className="contact__form-div contact__form-area">
+          <div className="contact__form-div contact__form-area" style={{marginTop: '1rem'}}>
             <textarea
               name="message"
               cols="30"
               rows="10"
-              className="contact__form-input"
+              className="contact__form-input "
               placeholder="Write your message"
               value={formData.message}
               onChange={handleChange}
             />
           </div>
 
-          <button className="btn" type="submit" disabled={loading}>
+          <button className="btn" style={{marginTop: '1rem'}} type="submit" disabled={loading}>
             {loading ? 'Sending...' : 'Send Message'}
           </button>
 
